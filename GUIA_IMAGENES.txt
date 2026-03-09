@@ -1,0 +1,116 @@
+═══════════════════════════════════════════════════════════════
+           GUÍA DE IMÁGENES - FRÁVEGA CLONE
+       Carpeta destino: /public/images/
+═══════════════════════════════════════════════════════════════
+
+Todas las imágenes van dentro de la carpeta:
+  fravega/public/images/
+
+──────────────────────────────────────────
+  CATEGORÍAS (íconos del carrusel superior)
+──────────────────────────────────────────
+cat-celulares.jpg         → Ícono/foto de un celular (Samsung Galaxy S25 Ultra)
+cat-heladeras.jpg         → Ícono/foto de una heladera
+cat-televisores.jpg       → Ícono/foto de un televisor
+cat-lavado.jpg            → Ícono/foto de una lavarropas
+cat-colchones.jpg         → Ícono/foto de un colchón/sommier
+cat-pequenos-electro.jpg  → Ícono/foto de pequeños electrodomésticos (licuadora, etc.)
+cat-notebooks.jpg         → Ícono/foto de una notebook
+cat-muebles.jpg           → Ícono/foto de un sillón/mueble
+cat-cocinas.jpg           → Ícono/foto de una cocina/horno
+cat-bicicletas.jpg        → Ícono/foto de una bicicleta
+
+──────────────────────────────────────────
+  BANNERS ELECTRO FANS (4 cards negras)
+──────────────────────────────────────────
+banner-tv.jpg             → Foto de televisor sobre fondo oscuro (imagen de hincha/estadio)
+banner-celulares.jpg      → Foto de celular Samsung sobre fondo oscuro
+banner-muebles.jpg        → Foto de ropero/closet sobre fondo oscuro
+banner-pequenos.jpg       → Foto de licuadora Electrolux sobre fondo oscuro
+
+──────────────────────────────────────────
+  PRODUCTOS - OFERTAS ÚNICAS
+──────────────────────────────────────────
+prod-tv-samsung-50.jpg       → Smart TV Samsung 50" LED 4K Crystal UHD U8000F
+prod-heladera-philco.jpg     → Heladera Philco No Frost Side by Side PHSB470XD2 (fondo blanco)
+prod-samsung-s26.jpg         → Imagen promo Prepaid Card Samsung S26 (fondo dorado/negro)
+prod-lavarropas-philco.jpg   → Lavarropas Carga Frontal Philco 6,5kg blanco
+prod-ps5.jpg                 → Playstation 5 Digital + juegos Astro y GT7 (caja incluida)
+
+──────────────────────────────────────────
+  PRODUCTOS - FIJATE LO NUEVO
+──────────────────────────────────────────
+prod-cocina-madesa.jpg       → Combo Cocina Esquinero Vik Madesa 399cm (foto ambiente, gris oscuro)
+prod-hidrolavadora-admiral.jpg → Hidrolavadora Inalámbrica Admiral 200w amarilla/negra
+prod-sommier-serta.jpg       → Sommier y Colchón 2 Plazas Serta (blanco)
+prod-bateria-hudson.jpg      → Batería de Cocina Aluminio Antiadherente Hudson (negro mate)
+prod-sommier-lanin.jpg       → Conjunto Sommier Espuma Elite Lanin 140x (azul marino/plata)
+
+──────────────────────────────────────────
+  PRODUCTOS - ADMIRAL
+──────────────────────────────────────────
+prod-maquina-coser.jpg       → Máquina de Coser Admiral AD-MC705 12P (blanca)
+prod-freidora-admiral.jpg    → Freidora Admiral AD-AF5007M 6L (negra)
+prod-taladro-admiral.jpg     → Taladro Inalámbrico Admiral 12v amarillo/negro
+prod-tv-admiral-60.jpg       → Smart TV Admiral 60" QLED 4K Google TV (pantalla negra)
+prod-purificador-admiral.jpg → Purificador de Aire Admiral 60cm 918A Inox (plateado)
+
+──────────────────────────────────────────
+  PRODUCTOS - HERRAMIENTAS
+──────────────────────────────────────────
+prod-soldadora.jpg           → Soldadora Inverter Lusqtoff Megairon100-8 naranja
+prod-hidro-admiral.jpg       → Hidrolavadora Admiral 1200w 100 Bar amarilla
+prod-desmalezadora.jpg       → Desmalezadora Naftera Cilindraje naranja con repuestos
+prod-amoladora.jpg           → Amoladora Angular Black & Decker G720n naranja/negra
+prod-cortadora.jpg           → Cortadora de Pasto Eléctrica 1300W (verde/negra)
+
+──────────────────────────────────────────
+  PRODUCTOS - BAZAR
+──────────────────────────────────────────
+prod-organizador-cajon.jpg   → Organizador de Cajón 16 Divisiones gris/blanco
+prod-cesto-basura.jpg        → Combo Cesto de Basura + Escobilla acero inox
+prod-zapatero.jpg            → Organizador Zapatero Ajustable metálico negro/marrón
+prod-centrifugador.jpg       → Centrifugador Escurridor Eléctrico Verduras (blanco/plateado)
+prod-budinera.jpg            → Budinera 22cm Molde Carbon Antiadherente oscura
+
+──────────────────────────────────────────
+  PRODUCTOS - TECNO Y ELECTRO
+──────────────────────────────────────────
+prod-tv-tcl-32.jpg           → Smart TV TCL 32" QLED FHD 32S5K (foto con Messi/Argentina)
+prod-moto-edge60.jpg         → Celular Motorola Edge 60 Fusion 8GB azul/gris
+prod-notebook-lenovo.jpg     → Notebook Lenovo IdeaPad Slim 5i azul
+prod-router-tplink.jpg       → Router TP-Link Wi-Fi blanco con antenas
+prod-aire-admiral.jpg        → Aire Acondicionado Inverter Admiral AD09AGINV blanco/plateado
+
+──────────────────────────────────────────
+  PRODUCTOS - HELADERAS Y LAVADO
+──────────────────────────────────────────
+prod-lavarro-philco-pred.jpg → Lavarropas Philco Predicta PHLF6510P2 Carga Frontal gris
+prod-heladera-drean.jpg      → Heladera Drean HDR280F50B Cíclica 277L blanca
+prod-lavarro-smartlife.jpg   → Lavarropas Smartlife 6K SL-WMU061000W blanco
+prod-heladera-smartlife.jpg  → Heladera No Frost Smartlife Inverter 260L plateada
+prod-lavasecarropas-philco.jpg → Lavasecarropas Philco Inverter PHLS128-2GSN gris oscuro
+
+══════════════════════════════════════════════════════════════
+  NOTAS IMPORTANTES:
+══════════════════════════════════════════════════════════════
+• Todas las fotos de producto idealmente sobre fondo BLANCO o MUY CLARO
+• Tamaño recomendado: 400x400px mínimo para productos
+• Tamaño recomendado: 600x400px para banners de categoría
+• Tamaño recomendado: 100x80px para íconos de categoría
+• Formato: JPG o WebP (se puede cambiar extensión en App.jsx si usás .png o .webp)
+• Si no tenés alguna imagen, el código muestra un ícono 📦 con el nombre del archivo
+  como fallback, así podés ir agregando de a una.
+
+══════════════════════════════════════════════════════════════
+  CÓMO CORRER EL PROYECTO:
+══════════════════════════════════════════════════════════════
+1. cd fravega
+2. npm install
+3. npm run dev
+4. Abrir http://localhost:5173
+
+Para hacer build de producción:
+  npm run build
+  (Los archivos quedan en /dist)
+══════════════════════════════════════════════════════════════
